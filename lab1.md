@@ -6,28 +6,28 @@
 
 В рамках лабораторной работы были выполнены следующие этапы:
 
-1.  **[Обзор и цели](../../lab1/lab1_report.md)**
+1.  **[Обзор и цели](https://github.com/fpmi-hci-2025/project13-stealthisproject/blob/docs/docs/lab1/lab1_report.md)**
     *   Определение целей проекта и границ системы.
     *   Формулировка проблемы.
 
-2.  **[Бизнес-процессы](../../lab1/business_processes.md)**
+2.  **[Бизнес-процессы](https://github.com/fpmi-hci-2025/project13-stealthisproject/blob/docs/docs/lab1/business_processes.md)**
     *   Описание текущих бизнес-процессов (AS-IS).
     *   Моделирование будущих процессов (TO-BE).
     *   BPMN диаграммы.
 
-3.  **[Анализ конкурентов](../../lab1/competitor_analysis.md)**
+3.  **[Анализ конкурентов](https://github.com/fpmi-hci-2025/project13-stealthisproject/blob/docs/docs/lab1/competitor_analysis.md)**
     *   Сравнение с аналогами (Tutu.ru, BDZ.bg, etc.).
     *   Выявление сильных и слабых сторон.
 
-4.  **[Объектная модель](../../lab1/object_model.md)**
+4.  **[Объектная модель](https://github.com/fpmi-hci-2025/project13-stealthisproject/blob/docs/docs/lab1/object_model.md)**
     *   Выделение ключевых сущностей предметной области.
     *   Атрибуты и связи.
 
-5.  **[Персоны и сценарии](../../lab1/personas.md)**
+5.  **[Персоны и сценарии](https://github.com/fpmi-hci-2025/project13-stealthisproject/blob/docs/docs/lab1/personas.md)**
     *   Разработка портретов пользователей (Personas).
     *   Empathy Maps.
 
-6.  **[Результаты опроса](../../lab1/user_survey.md)**
+6.  **[Результаты опроса](https://github.com/fpmi-hci-2025/project13-stealthisproject/blob/docs/docs/lab1/user_survey.md)**
     *   Анализ потребностей реальных пользователей.
 
 ## Ключевые результаты
