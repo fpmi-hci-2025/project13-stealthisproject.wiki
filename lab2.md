@@ -4,7 +4,7 @@
 
 ## Содержание отчета
 
-1.  **[Постановка задачи](/docs/lab2/01_problem_statement.md)**
+1.  **[Постановка задачи](https://github.com/fpmi-hci-2025/project13-stealthisproject/blob/docs/docs/lab2/01_problem_statement.md)**
     *   Цели и задачи проектирования интерфейса.
 
 2.  **[Стратегия дизайна](/docs/lab2/02_design_strategy.md)**
